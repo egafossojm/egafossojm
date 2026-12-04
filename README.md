@@ -1,13 +1,13 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Ega Fosso
 ==================================================================================================================================
 
-Cloud Architect, DevOps and AI Engineer
+AWS Cloud Architect, DevOps and AI Engineer
 -------------------------------------------
 
 I am a certified Cloud Architect. I design and build resilient cloud Architectures!
 
 * 🌍  I'm based in Sherbrooke, QC, Canada
-* ✉️  You can contact me at [egafosso@gmail.com](mailto:egafosso@gmail.com)
+* ✉️  You can contact me at [contact@egafosso.com](mailto:contact@egafosso.com)
 * 🧠  I'm currently up-skilling on AI Engineering
 * 👥  I'm looking to collaborate on Interesting projects
 * 💬  Ask me about I Love playing Football, The real one... lol
