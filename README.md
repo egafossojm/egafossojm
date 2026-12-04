@@ -1,31 +1,76 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Ega Fosso
 ==================================================================================================================================
 
-AWS Cloud Architect, DevOps and AI Engineer
--------------------------------------------
+AWS Cloud Architect & DevOps
+----------------------------
 
-I am a certified Cloud Architect. I design and build resilient cloud Architectures!
+I am a certified Cloud Architect. I design and build resilient cloud Architectures
 
-* 🌍  I'm based in Sherbrooke, QC, Canada
+* 🌍  I'm based in Quebec, Canada
+* 🖥️  See my portfolio at [website](http://www.egafosso.com/en/)
 * ✉️  You can contact me at [contact@egafosso.com](mailto:contact@egafosso.com)
-* 🧠  I'm currently up-skilling on AI Engineering
-* 👥  I'm looking to collaborate on Interesting projects
-* 💬  Ask me about I Love playing Football, The real one... lol
+* 🚀  I'm currently working on [AI Engineering on AWS cloud](http://www.egafosso.com/en/blog/)
+* 🧠  I'm currently learning Agentic AI
+* 👥  I'm looking to collaborate on Cloud Architecture, DevOps or AI Projects
+* 💬  Ask me about Football(soccer)
 
-<table border="0">
+
+<table>
   <tr>
-        <td><a href="https://aws.amazon.com"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored-dark.svg" width="36" height="36" title="AWS" alt="AWS" /></a></td>
-        <td><a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" title="Docker" alt="Docker" /></a></td>
-            <td>    <a href="https://kubernetes.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/kubernetes-colored.svg" alt="Kubernetes" title="Kubernetes" width="36" height="36" /></a></td>
-        <td><a href="https://www.linux.org"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" title="Linux" alt="Linux" /></a></td>
-        <td><a href="https://www.gnu.org/software/bash/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/gnubash-colored.svg" width="36" height="36" title="Bash" alt="Bash" /></a></td>
-        <td><a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" title="MySQL" alt="MySQL" /></a></td>
-    <td><a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" title="Git" alt="Git" /></a></td>
-    <td><a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" title="Python" alt="Python" /></a></td>
-    <td><a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" title="TypeScript" alt="TypeScript" /></a></td>
-    <td><a href="https://code.visualstudio.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" width="36" height="36" title="VS Code" alt="VS Code" /></a></td>
-    <td><a href="https://www.vim.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vim-colored.svg" width="36" height="36" title="Vim" alt="Vim" /></a></td>
-    <td><a href="https://portal.azure.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/azure-colored.svg" width="36" height="36" title="Azure" alt="Azure" /></a></td>
+    <td align="center">
+      <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored.svg" width="36" height="36" title="AWS" alt="AWS"/></a>&nbsp;
+      <a href="https://azure.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/azure-colored.svg" width="36" height="36" title="Azure" alt="Azure"/></a>&nbsp;
+      <a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="36" height="36" title="Google Cloud Platform" alt="GCP"/></a>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" title="Linux" alt="Linux"/></a>&nbsp;
+      <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" title="Docker" alt="Docker"/></a>&nbsp;
+      <a href="https://kubernetes.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/kubernetes-colored.svg" width="36" height="36" title="Kubernetes" alt="Kubernetes"/></a>&nbsp;
+<a href="https://aws.amazon.com/ecs/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/whchoi98/aws-diagrams/main/skills/aws-diagram-design/assets/aws-icons/service/Containers/Arch_Amazon-Elastic-Container-Service_48.svg"
+       width="36" height="36" title="Amazon ECS" alt="Amazon ECS"/>
+</a>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" title="MySQL" alt="MySQL"/></a>&nbsp;
+      <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" title="PostgreSQL" alt="PostgreSQL"/></a>&nbsp;
+<a href="https://aws.amazon.com/dynamodb/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/whchoi98/aws-diagrams/main/skills/aws-diagram-design/assets/aws-icons/service/Databases/Arch_Amazon-DynamoDB_48.svg"
+       width="36" height="36" title="Amazon DynamoDB" alt="DynamoDB"/>
+</a>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" title="Git" alt="Git"/></a>&nbsp;
+      <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/gnubash-colored.svg" width="36" height="36" title="Bash" alt="Bash"/></a>&nbsp;
+      <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" title="Python" alt="Python"/></a>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+     <a href="https://aws.amazon.com/sagemaker/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/whchoi98/aws-diagrams/main/skills/aws-diagram-design/assets/aws-icons/service/Artificial-Intelligence/Arch_Amazon-SageMaker-AI_48.svg"
+       width="36" height="36" title="Amazon SageMaker" alt="SageMaker"/>
+</a>&nbsp;
+     <a href="https://aws.amazon.com/bedrock/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/whchoi98/aws-diagrams/main/skills/aws-diagram-design/assets/aws-icons/service/Artificial-Intelligence/Arch_Amazon-Bedrock_48.svg"
+       width="36" height="36" title="Amazon Bedrock" alt="Bedrock"/>
+</a>&nbsp;
+     <a href="https://aws.amazon.com/bedrock/agentcore/" target="_blank" rel="noreferrer">
+  <img src="https://raw.githubusercontent.com/whchoi98/aws-diagrams/main/skills/aws-diagram-design/assets/aws-icons/service/Artificial-Intelligence/Arch_Amazon-Bedrock-AgentCore_48.svg"
+       width="36" height="36" title="Amazon Bedrock AgentCore" alt="AgentCore"/>
+</a>&nbsp;
+      <a href="https://huggingface.co/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/huggingface-colored.svg" width="36" height="36" title="Hugging Face" alt="Hugging Face"/></a>
+    </td>
   </tr>
 </table>
 
